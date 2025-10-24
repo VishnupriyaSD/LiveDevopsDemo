@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="MySuite">
+    <listeners>
+        <listener class-name="com.Utility.TestNgListeners"/>
+    </listeners>
+
+    <test name="RegressionTests">
+        <classes>
+            <class name="testCases.loginPageTestcases"/>
+        </classes>
+    </test>
+</suite>
